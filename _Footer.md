@@ -16,6 +16,6 @@
 
 # QR Code Being Scanned
 
-![](https://imgur.com/oN7r38b)
+![](https://i.imgur.com/oN7r38b.png)
 
 [Album](https://imgur.com/a/Iarx5uU)
