@@ -1,18 +1,18 @@
 # Main Page
 
-![](https://imgur.com/KaAirFL)
+![](https://i.imgur.com/KaAirFL.png)
 
 # QR Code
 
-![](https://imgur.com/FXFREZ5)
+![](https://i.imgur.com/FXFREZ5.png)
 
 # Building Info Page - Visited
 
-![](https://imgur.com/sOK2nfm)
+![](https://i.imgur.com/DSY405g.png)
 
 # Building Info Page - Not Visited
 
-![](https://imgur.com/24Ag3ne)
+![](https://i.imgur.com/24Ag3ne.png)
 
 # QR Code Being Scanned
 
